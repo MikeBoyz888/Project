@@ -1,0 +1,364 @@
+.rewards-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  min-height: 80vh;
+  background: var(--background-secondary-color, #f8f9fa);
+
+  .rewards-header {
+    text-align: center;
+    margin-bottom: 50px;
+
+    h1 {
+      font-size: 42px;
+      margin-bottom: 12px;
+      color: var(--text-color, #2c3e50);
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    p {
+      font-size: 18px;
+      color: var(--text-secondary-color, #6c757d);
+      margin-bottom: 20px;
+      font-weight: 400;
+    }
+
+    .points-badge {
+      display: inline-block;
+      padding: 12px 32px;
+      background: var(--card-background-color, #fff);
+      color: var(--text-color, #495057);
+      border-radius: 8px;
+      font-size: 16px;
+      border: 1px solid var(--border-color, #dee2e6);
+      box-shadow: 0 2px 8px var(--shadow-color, rgba(0, 0, 0, 0.08));
+
+      strong {
+        font-weight: 600;
+        color: var(--primary-color, #007bff);
+        font-size: 20px;
+      }
+    }
+  }
+
+  .rewards-section,
+  .promo-section {
+    margin-bottom: 50px;
+
+    h2 {
+      font-size: 28px;
+      color: var(--text-color, #2c3e50);
+      margin-bottom: 24px;
+      font-weight: 600;
+    }
+  }
+
+  .rewards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+
+    .reward-card {
+      background: var(--card-background-color, white);
+      border-radius: var(--border-radius, 12px);
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: 0 2px 12px var(--shadow-color, rgba(0, 0, 0, 0.08));
+      transition: all 0.2s ease;
+      border: 1px solid var(--border-color, #e9ecef);
+
+      &:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 24px var(--shadow-color, rgba(0, 0, 0, 0.12));
+        border-color: var(--accent-color, #007bff);
+      }
+
+      .reward-icon {
+        font-size: 48px;
+        margin-bottom: 16px;
+      }
+
+      h3 {
+        font-size: 20px;
+        color: var(--text-color, #2c3e50);
+        margin-bottom: 12px;
+        font-weight: 600;
+      }
+
+      .reward-description {
+        font-size: 14px;
+        color: var(--text-secondary-color, #6c757d);
+        margin-bottom: 16px;
+        min-height: 40px;
+      }
+
+      .reward-cost {
+        margin-bottom: 20px;
+
+        .points-required {
+          display: inline-block;
+          padding: 6px 16px;
+          background: var(--background-secondary-color, #e7f3ff);
+          color: var(--primary-color, #007bff);
+          border-radius: 6px;
+          font-weight: 600;
+          font-size: 15px;
+        }
+      }
+
+      .reward-cooldown-notice,
+      .reward-redeemed-notice {
+        font-size: 13px;
+        margin-bottom: 12px;
+        font-weight: 500;
+      }
+
+      .reward-cooldown-notice {
+        color: var(--warning-color, #ff9800);
+      }
+
+      .reward-redeemed-notice {
+        color: var(--success-color, #28a745);
+      }
+
+      .btn-redeem {
+        width: 100%;
+        padding: 12px;
+        background: var(--button-primary-bg, #007bff);
+        color: var(--button-primary-text, white);
+        border: none;
+        border-radius: 6px;
+        font-size: 15px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.2s;
+
+        &:hover:not(:disabled) {
+          background: var(--hover-color, #0056b3);
+        }
+
+        &:disabled {
+          background: var(--text-light-color, #adb5bd);
+          cursor: not-allowed;
+          opacity: 0.7;
+        }
+      }
+    }
+  }
+
+  .promo-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    .promo-card {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--card-background-color, white);
+      border-radius: var(--border-radius, 12px);
+      padding: 24px;
+      box-shadow: 0 2px 12px var(--shadow-color, rgba(0, 0, 0, 0.08));
+      border: 1px solid var(--border-color, #e9ecef);
+      transition: all 0.2s ease;
+
+      &:hover {
+        box-shadow: 0 4px 16px var(--shadow-color, rgba(0, 0, 0, 0.12));
+      }
+
+      .promo-info {
+        flex: 1;
+
+        .promo-code-wrapper {
+          display: flex;
+          align-items: center;
+          gap: 12px;
+          margin-bottom: 12px;
+
+          .promo-code {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--primary-color, #007bff);
+            font-family: monospace;
+            letter-spacing: 1px;
+          }
+
+          .promo-badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+
+            &.public {
+              background: var(--background-secondary-color, #e7f3ff);
+              color: var(--info-color, #007bff);
+            }
+
+            &.game {
+              background: var(--background-secondary-color, #fff3cd);
+              color: var(--warning-color, #856404);
+            }
+
+            &.loyalty {
+              background: var(--background-secondary-color, #d4edda);
+              color: var(--success-color, #155724);
+            }
+          }
+
+          .btn-copy {
+            padding: 6px 16px;
+            background: var(--background-secondary-color, #e7f3ff);
+            color: var(--primary-color, #007bff);
+            border: 1px solid var(--primary-color, #007bff);
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s;
+
+            &:hover {
+              background: var(--primary-color, #007bff);
+              color: var(--button-primary-text, white);
+            }
+          }
+        }
+
+        .promo-details {
+          font-size: 15px;
+          color: var(--text-color, #495057);
+          margin-bottom: 6px;
+          font-weight: 500;
+        }
+
+        .promo-expiry {
+          font-size: 14px;
+          color: var(--text-secondary-color, #6c757d);
+        }
+
+        .promo-source {
+          font-size: 13px;
+          color: var(--text-light-color, #8c92a1);
+          margin-top: 4px;
+          margin-bottom: 0;
+        }
+      }
+
+      .promo-status {
+        .status-active {
+          display: inline-block;
+          padding: 6px 16px;
+          background: var(--background-secondary-color, #d4edda);
+          color: var(--success-color, #155724);
+          border-radius: 6px;
+          font-weight: 500;
+          font-size: 13px;
+        }
+
+        .status-used {
+          display: inline-block;
+          padding: 6px 16px;
+          background: var(--background-secondary-color, #f8d7da);
+          color: var(--danger-color, #721c24);
+          border-radius: 6px;
+          font-weight: 500;
+          font-size: 13px;
+        }
+      }
+    }
+  }
+
+  .no-rewards,
+  .no-promos {
+    text-align: center;
+    padding: 60px 30px;
+    background: var(--card-background-color, white);
+    border-radius: var(--border-radius, 12px);
+    border: 1px solid var(--border-color, #e9ecef);
+    box-shadow: 0 2px 12px var(--shadow-color, rgba(0, 0, 0, 0.08));
+
+    p {
+      font-size: 16px;
+      color: var(--text-secondary-color, #6c757d);
+      margin-bottom: 8px;
+
+      &.hint {
+        font-size: 14px;
+        color: var(--text-light-color, #adb5bd);
+      }
+    }
+  }
+
+  .rewards-loading {
+    text-align: center;
+    padding: 80px 30px;
+    font-size: 16px;
+    color: var(--text-secondary-color, #6c757d);
+    background: var(--card-background-color, white);
+    border-radius: var(--border-radius, 12px);
+    border: 1px solid var(--border-color, #e9ecef);
+    box-shadow: 0 2px 12px var(--shadow-color, rgba(0, 0, 0, 0.08));
+  }
+
+  @media (max-width: 768px) {
+    padding: 40px 16px;
+
+    .rewards-header {
+      margin-bottom: 40px;
+
+      h1 {
+        font-size: 32px;
+      }
+
+      p {
+        font-size: 16px;
+      }
+
+      .points-badge {
+        font-size: 14px;
+        padding: 10px 24px;
+
+        strong {
+          font-size: 18px;
+        }
+      }
+    }
+
+    .rewards-section,
+    .promo-section {
+      h2 {
+        font-size: 24px;
+      }
+    }
+
+    .rewards-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .promo-list {
+      .promo-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+
+        .promo-info {
+          .promo-code-wrapper {
+            flex-direction: column;
+            align-items: flex-start;
+
+            .promo-code {
+              font-size: 18px;
+            }
+          }
+        }
+
+        .promo-status {
+          align-self: flex-end;
+        }
+      }
+    }
+  }
+}

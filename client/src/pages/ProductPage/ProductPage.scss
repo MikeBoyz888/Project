@@ -1,0 +1,114 @@
+.product {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: var(--background-color, #3e3e3f);
+  padding: 4% 0;
+  
+  .content {
+    width: 100%;
+    max-width: 1400px;
+    padding: 0 20px;
+    box-sizing: border-box;
+  }
+  
+  &--name {
+    display: flex;
+    justify-content: center;
+    color: var(--text-color, white);
+    align-items: center;
+    img {
+      width: 36px;
+      height: 36px;
+    }
+    h1 {
+      margin: 0;
+    }
+  }
+  &--arrange {
+    text-align: end;
+    color: var(--text-color, white);
+    margin-bottom: 20px;
+    
+    select {
+      color: var(--text-color, white);
+      background-color: var(--card-background-color, #2d2d2d);
+      border: 1px solid var(--border-color, #444);
+      outline: none;
+      padding: 8px 12px;
+      border-radius: var(--border-radius, 4px);
+      font-size: 14px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      min-width: 160px;
+      
+      &:hover {
+        border-color: var(--accent-color, #ff9921);
+        background-color: var(--surface-color, #3d3d3d);
+      }
+      
+      &:focus {
+        border-color: var(--accent-color, #ff9921);
+        box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent-color, #ff9921) 15%, transparent);
+      }
+      
+      option {
+        background-color: var(--card-background-color, #2d2d2d);
+        color: var(--text-color, white);
+        border-radius: var(--border-radius, 4px);
+        padding: 8px;
+      }
+    }
+  }
+  &--list {
+    margin-top: 2%;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+  }
+  &--null {
+    margin: 2% 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-color, white);
+  }
+}
+@media screen and (max-width: 480px) {
+  .product {
+    padding: 20px 0;
+    
+    .content {
+      padding: 0 12px;
+    }
+    
+    &--name {
+      margin-bottom: 16px;
+      
+      h1 {
+        font-size: 20px;
+      }
+    }
+    
+    &--arrange {
+      text-align: center;
+      margin-bottom: 16px;
+      
+      select {
+        width: 100%;
+        min-width: auto;
+        font-size: 13px;
+        padding: 10px 12px;
+      }
+    }
+    
+    &--list {
+      box-sizing: border-box;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 12px;
+    }
+  }
+}

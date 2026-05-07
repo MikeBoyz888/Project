@@ -1,0 +1,63 @@
+.order{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--background-secondary-color, #F0F0F0);
+
+    &--list{
+        margin: 2% 0;
+        display: flex;
+        justify-content: space-between;
+        height: auto;
+        border-bottom: 1px solid var(--border-color, #ccc);
+      
+        &--left{
+            align-items: center;
+            margin: 5px 0;
+            &--box{
+                display: flex;
+                justify-content: start;
+                align-items: center;
+                margin: 5px 0;
+                img{
+                    width: 100px;
+                    height: 100px;
+                }
+                h4{
+                    margin-left: 4px;
+                }
+            }
+        }
+        &--payment{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-sizing: border-box;
+            p{
+                padding-left: 2px;
+            }
+        }
+        &--center{
+            display: flex;
+            align-items: center;
+            &--box{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+               
+                h4{
+                    margin-left: 4px;
+                    padding-right: 8px;
+                }
+            }
+        }
+      
+    }
+}
+.background{
+    width: 100%;
+    background-color: var(--card-background-color, white);
+    box-shadow: 1px 1px 1px var(--shadow-color, rgba(0, 0, 0, 0.1));
+    color: var(--text-color, #000);
+}

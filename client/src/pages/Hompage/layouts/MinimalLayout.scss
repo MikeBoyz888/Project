@@ -1,0 +1,134 @@
+.minimal-layout {
+  width: 100%;
+  max-width: 100vw;
+  box-sizing: border-box;
+  background-color: var(--background-color, #fafafa);
+  padding-bottom: 40px;
+  font-family: var(--font-family, 'Roboto', sans-serif);
+
+  .minimal-hero {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 24px 20px 0;
+    border-radius: var(--border-radius, 16px);
+    overflow: hidden;
+  }
+
+  .minimal-divider {
+    max-width: 800px;
+    margin: 30px auto;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--border-color, #ddd), transparent);
+  }
+
+  .minimal-section-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-color, #222);
+    margin: 0 0 20px 0;
+    letter-spacing: -0.5px;
+    font-family: var(--font-family, 'Roboto', sans-serif);
+  }
+
+  .minimal-featured {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+
+    .minimal-featured-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+
+      .minimal-featured-card {
+        background: var(--card-background-color, white);
+        border-radius: var(--border-radius, 12px);
+        padding: 20px;
+        box-shadow: 0 1px 4px var(--shadow-color, rgba(0, 0, 0, 0.05));
+        border: 1px solid var(--border-light-color, #f0f0f0);
+        transition: box-shadow 0.3s ease;
+        overflow: hidden;
+
+        &:hover {
+          box-shadow: 0 4px 16px var(--shadow-color, rgba(0, 0, 0, 0.1));
+        }
+      }
+    }
+  }
+
+  .minimal-category {
+    max-width: 1000px;
+    margin: 30px auto 0;
+    padding: 0 20px;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  .minimal-products {
+    max-width: 1000px;
+    margin: 30px auto 0;
+    padding: 0 20px;
+    box-sizing: border-box;
+    overflow: hidden;
+
+    .minimal-products-inner {
+      > div {
+        margin-bottom: 20px;
+        overflow: hidden;
+      }
+    }
+  }
+
+  .minimal-recommendations {
+    max-width: 1000px;
+    margin: 30px auto 0;
+    padding: 0 20px;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  .minimal-blog {
+    max-width: 1000px;
+    margin: 30px auto 0;
+    padding: 0 20px;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  .minimal-policy {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 30px 20px;
+    margin-top: 40px;
+    border-top: 1px solid var(--border-light-color, #eee);
+    flex-wrap: wrap;
+    box-sizing: border-box;
+
+    .minimal-policy-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-secondary-color, #555);
+      font-size: 14px;
+      font-weight: 500;
+
+      svg {
+        color: var(--primary-color, #333);
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .minimal-featured .minimal-featured-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .minimal-policy {
+      gap: 20px;
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+}

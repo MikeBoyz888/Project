@@ -1,0 +1,50 @@
+{
+  "name": "client-next",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@radix-ui/react-dialog": "^1.1.15",
+    "@react-oauth/google": "^0.13.4",
+    "@reduxjs/toolkit": "^2.11.2",
+    "@tanstack/react-query": "^5.94.5",
+    "antd": "^6.3.3",
+    "axios": "^1.13.6",
+    "browser-image-compression": "^2.0.2",
+    "chart.js": "^4.5.1",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "date-fns": "^4.1.0",
+    "js-cookie": "^3.0.5",
+    "lucide-react": "^0.577.0",
+    "moment": "^2.30.1",
+    "next": "16.2.1",
+    "react": "19.2.4",
+    "react-chartjs-2": "^5.3.1",
+    "react-dom": "19.2.4",
+    "react-hook-form": "^7.72.0",
+    "react-icons": "^5.6.0",
+    "react-modal": "^3.16.3",
+    "react-quill-new": "^3.8.3",
+    "react-redux": "^9.2.0",
+    "react-slick": "^0.31.0",
+    "react-toastify": "^11.0.5",
+    "recharts": "^3.8.0",
+    "redux-persist": "^6.0.0",
+    "sass": "^1.98.0",
+    "slick-carousel": "^1.8.1",
+    "socket.io-client": "^4.8.3",
+    "sweetalert2": "^11.26.24",
+    "tailwind-merge": "^3.5.0",
+    "tailwindcss-animate": "^1.0.7"
+  },
+  "devDependencies": {
+    "eslint": "^9",
+    "eslint-config-next": "16.2.1"
+  }
+}

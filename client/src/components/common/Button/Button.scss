@@ -1,0 +1,17 @@
+.button{
+  background-color: var(--button-primary-bg, red);
+  color: var(--button-primary-text, white);
+  width: 100%;
+  border-radius: var(--border-radius, 4px);
+  padding: 12px 0;
+  font-size: var(--font-size, 16px);
+  font-family: var(--font-family, inherit);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  
+  &:hover {
+    background-color: var(--hover-color, darkred);
+    opacity: 0.9;
+  }
+}

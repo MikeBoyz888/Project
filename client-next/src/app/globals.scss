@@ -1,0 +1,185 @@
+:root {
+  --primary-color: #007bff;
+  --secondary-color: #6c757d;
+  --accent-color: #28a745;
+  --success-color: #28a745;
+  --danger-color: #dc3545;
+  --warning-color: #ffc107;
+  --info-color: #17a2b8;
+  --background-color: #ffffff;
+  --background-secondary-color: #f8f9fa;
+  --surface-color: #ffffff;
+  --card-background-color: #ffffff;
+  --text-color: #212529;
+  --text-secondary-color: #6c757d;
+  --text-light-color: #868e96;
+  --border-color: #dee2e6;
+  --border-light-color: #e9ecef;
+  --hover-color: #0056b3;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --overlay-color: rgba(0, 0, 0, 0.5);
+  --link-color: #007bff;
+  --link-hover-color: #0056b3;
+  --button-primary-bg: #007bff;
+  --button-primary-text: #ffffff;
+  --button-secondary-bg: #6c757d;
+  --button-secondary-text: #ffffff;
+  --input-border-color: #ced4da;
+  --input-background-color: #ffffff;
+  --input-text-color: #212529;
+  --footer-background-color: #1a1a1a;
+  --footer-text-color: #ffffff;
+  --border-radius: 8px;
+  --font-family: 'Roboto', sans-serif;
+  --font-size: 16px;
+}
+
+body {
+    font-family: var(--font-family, Arial, sans-serif);
+    background-color: var(--background-color, #f0f0f0);
+    color: var(--text-color, #333);
+    margin: 0;
+    padding: 0;
+    font-size: var(--font-size, 14px);
+    max-width: 100%;
+  }
+  button{
+    cursor: pointer;
+  }
+
+  .content {
+    width: 1200px;
+    text-align: center;
+    height: 100%;
+   
+   
+  }
+  .none {
+    display: none;
+  }
+  .point{
+  cursor: pointer;
+  }
+  .btn{
+    padding: 4px 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--button-primary-bg, black);
+    color: var(--button-primary-text, white);
+    border-radius: var(--border-radius, 4px);
+    border: none;
+    cursor: pointer;
+    transition: opacity 0.2s;
+
+    &:hover {
+      opacity: 0.9;
+    }
+  }
+
+  a {
+    color: var(--link-color, #007bff);
+    text-decoration: none;
+    transition: color 0.2s;
+
+    &:hover {
+      color: var(--link-hover-color, #0056b3);
+    }
+  }
+
+  input, textarea, select {
+    font-family: var(--font-family, Arial, sans-serif);
+    font-size: var(--font-size, 14px);
+  }
+
+  input[type="text"]:not(.ant-input):not(.ant-input-number-input):not(.ql-editor),
+  input[type="email"]:not(.ant-input),
+  input[type="password"]:not(.ant-input),
+  input[type="number"]:not(.ant-input):not(.ant-input-number-input),
+  textarea:not(.ant-input),
+  select:not(.ant-select):not(.ant-select-selector) {
+    border: 1px solid var(--input-border-color, #ced4da);
+    background-color: var(--input-background-color, #ffffff);
+    color: var(--input-text-color, #212529);
+    border-radius: var(--border-radius, 4px);
+    padding: 8px 12px;
+
+    &:focus {
+      outline: none;
+      border-color: var(--primary-color, #007bff);
+      box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+    }
+  }
+  .error-message{
+    color: red;
+    width: 100% !important; 
+  }
+  @media screen and (max-width: 768px) {
+    .content {
+      width: 100%;
+      padding: 0 ;
+      background-origin: border-box;
+    }
+  }
+  
+  @media screen and (max-width: 480px) {
+    .content {
+      width: 100%;
+      padding: 0 ;
+      background-origin: border-box;
+     
+    }
+  }
+  @media screen and (max-width: 1000px) {
+    .content {
+      width: 100%;
+      padding: 0 ;
+    
+      background-origin: border-box;
+    }
+  }
+
+  .right-to-left-animation {
+    animation: example 0.5s ease-out forwards;
+  }
+  
+  @keyframes example {
+    from {
+      transform: translateX(100%);
+      opacity: 0; 
+    }
+    to {
+      transform: translateX(0); 
+      opacity: 1; 
+    }
+  }
+
+  // quill
+  .ql-toolbar{
+    display: flex !important;
+  }
+  .ql-editor{
+    min-height: 30vh !important;
+  }
+  .ql-formats{
+    display: flex !important;
+}
+
+/* Reset admin container properties so the store theme does not leak into Admin components */
+.admin-container {
+  --input-background-color: #ffffff;
+  --input-text-color: #212529;
+  --input-border-color: #d9d9d9;
+  --background-color: #f0f2f5;
+  --text-color: #333333;
+  --primary-color: #1890ff;
+  --surface-color: #ffffff;
+}
+
+/* Forcibly reset antd inputs falling back to scss variable bindings */
+.admin-container input.ant-input,
+.admin-container .ant-select-selector,
+.admin-container .ant-input-number-input {
+  background-color: #ffffff !important;
+  color: #212529 !important;
+}
